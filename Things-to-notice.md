@@ -18,6 +18,13 @@ yarn dev // serves development environment
 yarn lint // lints all JS and SCSS files
 ```
 
+### Styling
+
+All stylings are done using SCSS + Postcss processors. SCSS stylesheets are located under score/styles and Browsersync will pick up any file changes and compile SCSS to CSS into ``` dist ``` folder.
+
+### Styling -> Theming
+
+Put descriptions about it.
 
 ### Link to customElements API
 
