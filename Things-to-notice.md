@@ -14,8 +14,8 @@ git clone https://github.com/JasonShin/MerinoUI.git
 npm install -g yarn // or install it natively
 yarn install
 yarn add global eslint
-gulp serve // serves development environment
-gulp lint // lints all JS and SCSS files
+yarn serve // serves development environment
+yarn lint // lints all JS and SCSS files
 ```
 
 
