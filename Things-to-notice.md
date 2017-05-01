@@ -33,6 +33,9 @@ Put descriptions about it.
 
 https://developer.mozilla.org/en-US/docs/Web/Web_Components/Custom_Elements
 
+Useful Tutorials:
+https://www.html5rocks.com/en/tutorials/webcomponents/customelements/
+
 MerinoUI ecosystem relies on Custom elements API. Please make sure you have full understand of it.
 
 ### Flat UI will be initial goal for default theme
